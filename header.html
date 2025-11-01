@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       
+        
+        nav{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            background-color: rgb(172, 181, 181);
+        }
+        nav ul{
+            display: flex;
+             gap: 10px;
+             align-items: center;
+
+        }
+        nav ul li{
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+           
+        }
+        nav ul li span{
+            padding: 0 5px;
+        }
+       main{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        
+         
+       }
+        main div{
+            height: 150px;
+            width: 200px;
+            background-color: rgb(204, 200, 200);
+            padding: 20px;
+           margin: 20px;
+           
+           text-align: center;
+           
+        }
+        main div p{
+            border: 2px ;
+            border-radius: 40px;
+            padding: 10px;
+            background-color: rgb(235, 196, 25);
+        }
+         @media  screen and (max-width:4\00px){
+            main{
+                
+                grid-template-columns: 1fr;
+                background-color: red;
+
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            
+            <div>
+                <img src="https://www.ultraedit.com/wp-content/uploads/2023/01/Dark-logo.png" height="50px" width="200px">
+            </div>
+
+            <ul>
+                <li><span>products</span><img src="https://hugeicons.com/_next/image?url=https%3A%2F%2Fico.hugeicons.com%2Farrow-down-01-stroke-rounded%403x.webp%3Fv%3D3.0&w=48&q=75"height = "15px"></li>
+                <li><span>pricing</span><img src="https://hugeicons.com/_next/image?url=https%3A%2F%2Fico.hugeicons.com%2Farrow-down-01-stroke-rounded%403x.webp%3Fv%3D3.0&w=48&q=75"height = "15px"></li>
+                <li><span>Resources</span><img src="https://hugeicons.com/_next/image?url=https%3A%2F%2Fico.hugeicons.com%2Farrow-down-01-stroke-rounded%403x.webp%3Fv%3D3.0&w=48&q=75"height = "15px"></li>
+                <li><span>Our company</span><img src="https://hugeicons.com/_next/image?url=https%3A%2F%2Fico.hugeicons.com%2Farrow-down-01-stroke-rounded%403x.webp%3Fv%3D3.0&w=48&q=75"height = "15px"></li>
+                <li><img src="https://www.ultraedit.com/wp-content/uploads/2023/01/UE_logo_icon_white.png" height="20px" width="20px"></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+        <div class="box1">
+            <h2>English</h2>
+            <h3>Includes all language</h3>
+            <p>Download 64-bit</p>
+        </div>
+        <div class="box2"></div>
+        <div class="box3"></div>
+        <div class="box4"></div>
+        <div class="box5"></div>
+        <div class="box6"></div>
+        <div class="box7"></div>
+        <div class="box8"></div>
+        <div class="box9"></div>
+        <div class="box10"></div>
+    </main>
+    
+</body>
+</html>
